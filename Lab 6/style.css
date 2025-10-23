@@ -1,0 +1,79 @@
+/* Background color for entire page and found in the HTML & CSS Design and Build Websites book by Jon Duckett*/ 
+body {
+    background-color: #f0f8ff; /* Light blue hex and learned in RGB Color Code*/
+    font-family: Arial, sans-serif;/*learned in Adobe Fonts */
+    padding: 20px;
+}
+
+/* H1 header styling and found in the HTML & CSS Design and Build Websites book by Jon Duckett*/
+h1 {
+    color: rgb(0, 102, 204); /* rgb blue and learned in RGB Color Code*/
+    font-family: 'Georgia', serif;/*learned in Adobe Fonts */
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* City headers with different colors & fonts and found in the HTML & CSS Design and Build Websites book by Jon Duckett*/
+#chicago h3 {
+    color: darkred; /* orange rgb and learned in RGB Color Code */
+    font-family: 'Courier New', monospace;  /*learned in Adobe Fonts */
+}
+
+#new-york h3 {
+    color: #006400; /* dark green hex and learned in RGB Color Code*/ 
+    font-family: 'Verdana', sans-serif;/*learned in Adobe Fonts */
+}
+
+#durango h3 {
+    color: rgb(255, 140, 0); /* orange rgb and learned in RGB Color Code */
+    font-family: 'Trebuchet MS', sans-serif; /*learned in Adobe Fonts */
+}
+
+#london h3 {
+    color: navy;/* learned in RGB Color Code */
+    font-family: 'Lucida Console', monospace;  /*learned in Adobe Fonts */
+}
+
+/* Table styling and found in the HTML & CSS Design and Build Websites book by Jon Duckett*/
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 40px;
+}
+
+/* Day headers and found in the HTML & CSS Design and Build Websites book by Jon Duckett*/
+th {
+    background-color: #ffffff; /* white and learned in RGB Color Code */
+    color: #333333; /* dark gray and learned in RGB Color Code */
+    font-style: italic;
+    font-family: Arial, sans-serif;  /*learned in Adobe Fonts */
+    padding: 10px 5px;
+    border: 1px solid #ccc;
+}
+
+/* Weather forecast cells and found in the HTML & CSS Design and Build Websites book by Jon Duckett*/
+td {
+    font-size: 1.2em; /* larger font */
+    font-weight: bold;
+    padding: 10px 5px;
+    border: 1px solid #D3D3D3; /* light gray and learned in RGB Color Code */
+    text-align: center;
+}
+
+/* Weather images and found in the HTML & CSS Design and Build Websites book by Jon Duckett */
+.weather img {
+    width: 50px;
+    height: 50px;
+    vertical-align: middle;
+    margin-left: 5px;
+}
+
+/* Inline spans for day and weather to control display and found in the HTML & CSS Design and Build Websites book by Jon Duckett*/
+.day, .weather {
+    display: inline-block;
+}
+/* Hover effect for table cells to improve user experience and found in the HTML & CSS Design and Build Websites book by Jon Duckett*/
+td:hover {
+    background-color: #e6f2ff; /* light blue hover and learned in RGB Color Code */
+    cursor: default;
+}
